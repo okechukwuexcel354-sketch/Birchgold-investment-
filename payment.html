@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Payment - Brich Gold Investment</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/favicon.ico"></head><body>
+<header>
+  <div class="logo"><img src="assets/logo.png">Brich Gold Investment</div>
+  <nav><a href="index.html">Home</a><a href="plans.html">Plans</a><a href="payment.html">Payment</a><a href="contact.html">Contact</a></nav>
+</header>
+<main class="container">
+  <div class="card">
+    <h2>Payment</h2>
+    <p class="small">Send your MininPay payment to this address. After payment, go to Contact to register your deposit.</p>
+    <div class="address" id="wallet">0xe38BbD5B18a99B321615C32081961b7620B660f1</div>
+    <div style="margin-top:12px;display:flex;gap:8px;align-items:center">
+      <button class="copy-btn" onclick="copyAddress()">Copy address</button>
+      <button class="button" onclick="downloadQR()">Show QR</button>
+    </div>
+    <div id="qr" style="margin-top:12px;display:none"></div>
+  </div>
+</main>
+<footer class="footer">Brich Gold Investment — Building a better future.<br>Contact: <a href="mailto:brichgoldgroup@gmail.com">brichgoldgroup@gmail.com</a></footer>
+<script>
+function copyAddress(){ navigator.clipboard.writeText(document.getElementById('wallet').innerText).then(()=>alert('Address copied')) }
+function downloadQR(){
+  const w = document.getElementById('wallet').innerText.trim();
+  const url = 'https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=' + encodeURIComponent(w);
+  const el = document.getElementById('qr');
+  el.innerHTML = '<img src="'+url+'" alt="qr">';
+  el.style.display='block';
+}
+</script>
+</body></html>

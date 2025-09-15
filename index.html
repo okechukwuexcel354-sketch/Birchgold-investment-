@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brich Gold Investment</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/favicon.ico">
+</head>
+<body>
+<header>
+  <div class="logo"><img src="assets/logo.png" alt="logo">Brich Gold Investment</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="plans.html">Plans</a>
+    <a href="payment.html">Payment</a>
+    <a href="contact.html">Contact</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+<main class="container">
+  <div class="hero">
+    <div>
+      <div class="card">
+        <h1 class="h1">Build wealth with Brich Gold</h1>
+        <p class="lead">Professional investment platform — polished UI, interactive dashboard, and clear payment flow.</p>
+        <div class="plans">
+          <div class="plan"><strong>Growth</strong><div class="small">$500 — 30 days</div></div>
+          <div class="plan"><strong>Premium</strong><div class="small">$700 — 90 days</div></div>
+          <div class="plan"><strong>Elite</strong><div class="small">$1000 — 180 days</div></div>
+        </div>
+        <div style="margin-top:14px"><button class="button" onclick="location.href='contact.html'">Get Started</button></div>
+      </div>
+    </div>
+    <aside>
+      <div class="card">
+        <h3 style="margin:0 0 8px">Quick Payment</h3>
+        <div class="small">Send payment via MininPay to the address below</div>
+        <div style="margin-top:10px" class="address">0xe38BbD5B18a99B321615C32081961b7620B660f1</div>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button class="copy-btn" onclick="copyAddr()">Copy</button>
+          <button class="button" onclick="location.href='payment.html'">View Payment</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+</main>
+<footer class="footer">Brich Gold Investment — Brich Gold Investment — Building a better future.<br>Contact: <a href="mailto:brichgoldgroup@gmail.com">brichgoldgroup@gmail.com</a></footer>
+<script>
+function copyAddr(){
+  const addr = '0xe38BbD5B18a99B321615C32081961b7620B660f1';
+  navigator.clipboard && navigator.clipboard.writeText(addr).then(()=>alert('Address copied'));
+}
+</script>
+</body>
+</html>

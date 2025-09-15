@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact - Brich Gold Investment</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/favicon.ico"></head><body>
+<header>
+  <div class="logo"><img src="assets/logo.png">Brich Gold Investment</div>
+  <nav><a href="index.html">Home</a><a href="plans.html">Plans</a><a href="payment.html">Payment</a><a href="dashboard.html">Dashboard</a></nav>
+</header>
+<main class="container">
+  <div class="card">
+    <h2>Register Deposit</h2>
+    <p class="small">Choose a plan and submit. This will take you to your dashboard (demo).</p>
+    <div class="form-row"><label>Choose plan</label><br>
+      <select id="plan" class="select">
+        <option value="500">Growth - $500</option>
+        <option value="700">Premium - $700</option>
+        <option value="1000">Elite - $1000</option>
+      </select>
+    </div>
+    <div class="form-row"><label>Transaction ID (optional)</label><input id="tx" class="input" placeholder="tx hash or notes"></div>
+    <div class="form-row" style="margin-top:12px"><button class="button" onclick="go()">Submit & View Dashboard</button></div>
+  </div>
+</main>
+<footer class="footer">Brich Gold Investment — Building a better future.<br>Contact: <a href="mailto:brichgoldgroup@gmail.com">brichgoldgroup@gmail.com</a></footer>
+<script>
+function go(){
+  const amt = document.getElementById('plan').value;
+  const tx = document.getElementById('tx').value;
+  const url = 'dashboard.html?amount='+encodeURIComponent(amt)+(tx?('&tx='+encodeURIComponent(tx)):'');
+  location.href = url;
+}
+</script>
+</body></html>

@@ -1,0 +1,38 @@
+
+:root{
+  --gold:#b88700;
+  --bg:#0f1724;
+  --card:#ffffff;
+  --muted:#6b7280;
+  --glass: rgba(255,255,255,0.06);
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial; margin:0; background: linear-gradient(180deg,#f7f8fb,#eef2f7); color:var(--bg);}
+header{background:#fff;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 18px rgba(2,6,23,0.06);position:sticky;top:0;z-index:10}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--bg)}
+.logo img{height:40px;border-radius:50%}
+nav a{margin-left:16px;color:var(--bg);text-decoration:none;font-weight:600}
+.container{max-width:1000px;margin:28px auto;padding:0 18px}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:24px;align-items:start}
+.card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.05)}
+.h1{font-size:26px;margin:0 0 8px}
+.lead{color:var(--muted);margin-bottom:12px}
+.button{background:var(--gold);color:#fff;border:none;padding:10px 14px;border-radius:10px;font-weight:700;cursor:pointer}
+.small{color:var(--muted);font-size:14px}
+.plans{display:flex;gap:12px;margin-top:14px}
+.plan{flex:1;padding:14px;border-radius:10px;border:1px solid #f1e6c6;background:linear-gradient(180deg,#fff,#fff)}
+.address{font-family:monospace;background:#f7f7f9;padding:10px;border-radius:8px;word-break:break-word}
+.form-row{margin-top:10px}
+.footer{margin-top:30px;text-align:center;color:var(--muted);padding:18px}
+@media(max-width:880px){.hero{grid-template-columns:1fr}.plans{flex-direction:column}}
+.dashboard-top{display:flex;justify-content:space-between;gap:12px;align-items:center}
+.kpi{background:linear-gradient(180deg,#fff,#fff);padding:12px;border-radius:10px;flex:1;text-align:center}
+.select{padding:8px;border-radius:8px;border:1px solid #e6e9ef;width:100%}
+.copy-btn{padding:8px 10px;border-radius:8px;border:1px dashed #ddd;background:#fff;cursor:pointer}
+
+
+/* Full-screen and improved mobile behavior */
+html, body { height: 100%; }
+main.container { min-height: calc(100vh - 140px); display:flex; align-items:center; }
+.hero { align-items: center; gap: 18px; }
+@media(max-width:880px){ main.container{min-height:calc(100vh - 160px); padding-top:18px; padding-bottom:18px} .hero{grid-template-columns:1fr; align-items:start} }
